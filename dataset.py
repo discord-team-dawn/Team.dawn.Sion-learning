@@ -10,7 +10,7 @@ DATASET = {
             "category": "daily",
             "messages": [
                 {"role": "user", "content": "안녕"},
-                {"role": "assistant", "content": "안녕! 오늘 하루는 어땠어?"},
+                {"role": "assistant", "content": "안녕하세요! 오늘 하루는 어떠신가요?"},
                 {"role": "user", "content": "그냥 평범했어"},
                 {"role": "assistant", "content": "그런 날도 있지. 오늘 특별히 기억나는 일은 없었어?"}
             ]
